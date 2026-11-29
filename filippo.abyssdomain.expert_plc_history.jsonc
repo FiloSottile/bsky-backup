@@ -169,3 +169,26 @@
     "atproto": "did:key:zQ3shvhgYhrbzuqYcqAYBMeuEk5ncuLTqtwqdbE4bVBNEhZr8"
   }
 }
+{
+  "alsoKnownAs": [
+    "at://filippo.abyssdomain.expert",
+    "at://filippo.io"
+  ],
+  "prev": "bafyreihpjtubkb73p7xuyfarcjy3ylxdjeyrtvxqsjxm2gake2tbezhkoa",
+  "rotationKeys": [
+    "did:key:zDnaex81jaRgeBeS9uNrJRYDBfvJVrtN1cdrKez7Jq3GRy6Ck",
+    "did:key:zQ3shQvKdvdJEssYj7tXXYkABr9RYrLBFfFaopZJdZHqisHMa"
+  ],
+  "services": {
+    "atproto_pds": {
+      "endpoint": "https://selfhosted.social",
+      "type": "AtprotoPersonalDataServer"
+    }
+  },
+  "sig": "YSWowrfEEy9mCswUIeo3uPaOt7LfvUVySmmNrAuFxDRRIMK237LzAG3fOPUmXqlHnK7iuJsgFWOgnV05MRYKWA",
+  "type": "plc_operation",
+  "verificationMethods": {
+    "atproto": "did:key:zQ3shvhgYhrbzuqYcqAYBMeuEk5ncuLTqtwqdbE4bVBNEhZr8",
+    "atproto_kem": "did:key:zDnaeV3as373KhNznUDDfs7P3Y9fRUE481TigsKHNJkXJ54em"
+  }
+}
